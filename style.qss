@@ -1,0 +1,197 @@
+/* main.qss - светлая тема с цветными кнопками */
+
+QMainWindow, QWidget {
+    background-color: #f8fafc;
+}
+
+#sidebar {
+    background-color: #ffffff;
+    border-right: 1px solid #e2e8f0;
+}
+
+#logo {
+    font-size: 24px;
+    font-weight: bold;
+    color: #0f172a;
+    padding: 20px;
+    background-color: white;
+}
+
+QPushButton[nav="true"] {
+    text-align: left;
+    padding: 12px 20px;
+    background-color: transparent;
+    color: #475569;
+    font-size: 14px;
+    border-radius: 0px;
+}
+QPushButton[nav="true"]:hover {
+    background-color: #f1f5f9;
+    color: #0f172a;
+}
+QPushButton[nav="true"]:checked {
+    background-color: #eef2ff;
+    color: #3b82f6;
+    border-left: 4px solid #3b82f6;
+}
+
+.card {
+    background-color: white;
+    border-radius: 16px;
+    padding: 16px;
+    border: 1px solid #e2e8f0;
+}
+#card_title {
+    font-size: 14px;
+    color: #64748b;
+}
+#card_value {
+    font-size: 32px;
+    font-weight: bold;
+    color: #0f172a;
+}
+
+/* Зелёные кнопки */
+QPushButton[color="green"] {
+    background-color: #10b981;
+    color: white;
+    border: none;
+    padding: 8px 16px;
+    border-radius: 8px;
+    font-weight: bold;
+}
+QPushButton[color="green"]:hover {
+    background-color: #059669;
+}
+
+/* Голубые кнопки */
+QPushButton[color="blue"] {
+    background-color: #3b82f6;
+    color: white;
+    border: none;
+    padding: 8px 16px;
+    border-radius: 8px;
+    font-weight: bold;
+}
+QPushButton[color="blue"]:hover {
+    background-color: #2563eb;
+}
+
+/* Серые кнопки (например, «Отмена») */
+QPushButton[color="gray"] {
+    background-color: #6c757d;
+    color: white;
+    border: none;
+    padding: 8px 16px;
+    border-radius: 8px;
+    font-weight: bold;
+}
+QPushButton[color="gray"]:hover {
+    background-color: #5a6268;
+}
+
+/* Обычные кнопки без цвета (например, «Изменить») */
+QPushButton:not([color]) {
+    background-color: #e2e8f0;
+    color: #1e293b;
+    border: none;
+    padding: 8px 16px;
+    border-radius: 8px;
+    font-weight: bold;
+}
+QPushButton:not([color]):hover {
+    background-color: #cbd5e1;
+}
+
+/* Стили для кнопок Save/Cancel в диалогах (QDialogButtonBox) */
+QDialogButtonBox QPushButton[text="Save"],
+QDialogButtonBox QPushButton[text="Сохранить"] {
+    background-color: #10b981;
+}
+QDialogButtonBox QPushButton[text="Cancel"],
+QDialogButtonBox QPushButton[text="Отмена"] {
+    background-color: #6c757d;
+}
+QDialogButtonBox QPushButton[text="Save"]:hover,
+QDialogButtonBox QPushButton[text="Сохранить"]:hover {
+    background-color: #059669;
+}
+QDialogButtonBox QPushButton[text="Cancel"]:hover,
+QDialogButtonBox QPushButton[text="Отмена"]:hover {
+    background-color: #5a6268;
+}
+
+/* Таблицы */
+QTableWidget {
+    background-color: white;
+    alternate-background-color: #f8fafc;
+    gridline-color: #e2e8f0;
+    border: 1px solid #e2e8f0;
+    border-radius: 12px;
+}
+QHeaderView::section {
+    background-color: #f1f5f9;
+    padding: 10px;
+    font-weight: bold;
+    border: none;
+}
+QTableWidget::item {
+    padding: 6px;
+}
+
+/* Поля ввода */
+QLineEdit, QTextEdit, QComboBox {
+    padding: 8px;
+    border: 1px solid #cbd5e1;
+    border-radius: 8px;
+    background-color: white;
+    font-size: 12px;
+}
+QLineEdit:focus, QTextEdit:focus, QComboBox:focus {
+    border: 1px solid #3b82f6;
+}
+
+/* Группы */
+QGroupBox {
+    font-weight: bold;
+    border: 1px solid #e2e8f0;
+    border-radius: 12px;
+    margin-top: 12px;
+    padding-top: 12px;
+    background-color: white;
+}
+QGroupBox::title {
+    subcontrol-origin: margin;
+    left: 10px;
+    padding: 0 5px;
+}
+
+/* Диалоги */
+QDialog {
+    background-color: #f8fafc;
+}
+
+/* Кнопки поиска и сброса */
+QPushButton[color="blue"] {
+    background-color: #3985ff;
+    color: white;
+    border: none;
+    padding: 8px 16px;
+    border-radius: 8px;
+    font-weight: bold;
+}
+QPushButton[color="blue"]:hover {
+    background-color: #3985ff;
+}
+
+QPushButton[color="gray"] {
+    background-color: #6c757d;
+    color: white;
+    border: none;
+    padding: 8px 16px;
+    border-radius: 8px;
+    font-weight: bold;
+}
+QPushButton[color="gray"]:hover {
+    background-color: #5a6268;
+}
